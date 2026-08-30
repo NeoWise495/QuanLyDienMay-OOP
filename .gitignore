@@ -1,0 +1,12 @@
+﻿# Bỏ qua thư mục ẩn của Visual Studio
+.vs/
+
+# Bỏ qua thư mục build
+[Bb]in/
+[Oo]bj/
+
+# Bỏ qua các file cấu hình user
+*.user
+*.suo
+config.bat
+node_modules
